@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  display: flex;
+  position: fixed;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 20px;
+  background-color: #1b1b1b;
+  width: 100%;
+  top: 0;
+}
+.title {
+  margin-left: 10px;
+  color: #fff;
+}
+.elements {
+  color: #fff;
+  margin-right: 20px;
+  display: flex;
+  flex-direction: row;
+  margin-left: auto;
+  gap: 20px;
+  list-style: none;
+}
+.window {
+  background-color: #fff;
+  border-radius: 20px;
+  width: auto;
+  display: none;
+}
+.window.opened {
+  display: block;
+}
